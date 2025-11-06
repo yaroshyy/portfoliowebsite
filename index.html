@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio website – Yarik Yarosh" />
+    <title>Portfolio – Yarik Yarosh</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header role="banner" aria-label="Site header">
+      <div class="container">
+        <nav aria-label="Primary">
+          <div class="brand">
+            <strong>Yarik Yarosh</strong>
+          </div>
+          <div class="navlinks" role="list">
+            <a href="#home">Home</a>
+            <a href="#over">Over mij</a>
+            <a href="#projecten">Projecten</a>
+            <a href="#skills">Vaardigheden</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="container" tabindex="-1">
+      <!-- HERO / HOME -->
+      <section aria-labelledby="intro-title">
+        <div class="toolbar" style="margin-bottom: 12px">
+          <a href="CV.pdf" id="cv-link">CV downloaden (PDF)</a>
+          <a href="https://github.com/yaroshyy" target="_blank" rel="noopener"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/yaroslav-yarosh-33b09029b/"
+            target="_blank"
+            rel="noopener"
+            >LinkedIn</a
+          >
+        </div>
+        <div class="hero">
+          <div>
+            <h1 id="intro-title">
+              Hoi, ik ben <span id="student-name">Yarik Yarosh</span> 👋
+            </h1>
+            <p class="lead" id="intro-lead">
+              Junior webdeveloper (MBO 4, jaar 1). Deze portfolio is gebouwd
+              volgens het projectvoorstel (eindopdracht).
+            </p>
+            <div style="display: flex; gap: 10px; margin-top: 14px">
+              <a
+                class="card"
+                href="#projecten"
+                aria-label="Bekijk mijn projecten"
+                >Projecten →</a
+              >
+              <a class="card" href="#contact" aria-label="Neem contact op"
+                >Contact</a
+              >
+            </div>
+          </div>
+          <div class="card" aria-label="Snelle feiten">
+            <ul>
+              <li><strong>Focus:</strong> Frontend (HTML, CSS, JS)</li>
+              <li><strong>Tools:</strong> VS Code, Git, GitHub</li>
+              <li><strong>Locatie:</strong> Nederland, Leeuwarden</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- OVER MIJ -->
+      <section id="over" aria-labelledby="over-title">
+        <h2 id="over-title">Over mij</h2>
+        <div class="grid">
+          <div class="card about">
+            <img
+              class="avatar"
+              src="IMG_3779.jpeg"
+              alt="Yarik Yarosh in de bergen"
+            />
+            <div>
+              <p>
+                Hoi, ik ben Yarik, ik ben 19 jaar oud en ik studeer Software
+                Development op MBO-niveau 4. Dit is mijn eerste studiejaar. Ik
+                woon al ruim twee jaar in Nederland, leer de taal en ontdek de
+                cultuur van dit land dat mijn nieuwe thuis is geworden. Mijn
+                hobby’s zijn films kijken, reizen (vooral in de bergen) en
+                auto’s. Deze portfolio-website is één van mijn eerste projecten
+                en diende als een oefenplek om nieuwe dingen te leren in
+                webontwikkeling. Mijn doel is om mijn vaardigheden steeds verder
+                te verbeteren en nieuwe kennis op te doen binnen de IT-wereld.
+              </p>
+              <div class="kv" style="margin-top: 10px">
+                <div><strong>Naam:</strong> Yarik Yarosh</div>
+                <div>
+                  <strong>Opleiding:</strong> Software Development (MBO 4)
+                </div>
+                <div>
+                  <strong>Talen:</strong> Nederlands - b1 (in opleiding), Engels
+                  - b1-b2, Russisch - vloeiend, Oekraïens - vloeiend, Pools -
+                  b1-b2
+                </div>
+                <div>
+                  <strong>Zoekrichting:</strong> Stage / bijbaan (frontend)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTEN (placeholder tot jij data geeft) -->
+      <section id="projecten" aria-labelledby="projecten-title">
+        <h2 id="projecten-title">Projecten</h2>
+        <p class="lead">
+          Hier kunt u de projecten zien die ik tijdens de eerste weken van de
+          training heb gemaakt.
+        </p>
+        <p>(klik op de foto om te openen)</p>
+
+        <div class="grid cols-3" id="project-list">
+          <article class="project card" aria-labelledby="p1-title">
+            <a
+              class="thumb"
+              href="screensh.minitrvpg.jpg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="screensh.minitrvpg.jpg"
+                alt="Mini travel page – screenshot"
+              />
+            </a>
+            <h3 id="p1-title">Project 1</h3>
+            <p class="lead">
+              Deze pagina was de eerste ding die heb ik gedaan tijdens leren
+              basis HTML.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span>
+            </div>
+            <div style="display: flex; gap: 10px">
+              <a
+                href="https://github.com/yaroshyy/html/blob/main/minitravelpage_v2.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Code
+              </a>
+            </div>
+          </article>
+          <article class="project card" aria-labelledby="p2-title">
+            <a
+              class="thumb"
+              href="rekenmachinecsrnsh.jpg"
+              target="_blank"
+              rel="noopener"
+            >
+              <img
+                src="rekenmachinecsrnsh.jpg"
+                alt="Mini travel page – screenshot"
+              />
+            </a>
+            <h3 id="p2-title">Project 2</h3>
+            <p class="lead">
+              Het eerste project geschreven in Python, een rekenmachine die
+              geweldig werkt.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+            </div>
+            <div style="display: flex; gap: 10px">
+              <a
+                href="https://github.com/yaroshyy/html/blob/main/rekenmachine%20copy%202.py"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Code
+              </a>
+            </div>
+          </article>
+        </div>
+        <p klass="lead">Meer projecten volgen binnenkort!</p>
+      </section>
+
+      <!-- VAARDIGHEDEN -->
+      <section id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Vaardigheden</h2>
+        <div class="grid">
+          <div class="card">
+            <ul>
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JS</li>
+              <li>Git & GitHub</li>
+              <li>VS Code</li>
+              <li>Basis UI/UX‑ontwerp</li>
+              <li>Toegankelijkheid (a11y)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      CONTACT
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <div class="grid">
+          <form class="card" aria-describedby="contact-note">
+            <p id="contact-note" class="lead">
+              Stuur mij een bericht via dit formulier of via mijn school e‑mail.
+            </p>
+            <label for="name">Naam</label>
+            <input id="name" name="name" autocomplete="name" required />
+            <label for="email">E‑mail</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+            <label for="message">Bericht</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <button type="submit">Versturen</button>
+            <p class="lead" style="margin: 8px 0 0">
+              School:
+              <a href="mailto:507072@student.firda.nl"
+                >507072@student.firda.nl</a
+              >
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <section aria-label="Footer">
+        <div class="foot">
+          <span>© <span id="year"></span> Yarik Yarosh</span>
+          <span><a href="#home">Naar boven ↑</a></span>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      // Jaar
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Smooth scroll + focus
+      document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        a.addEventListener("click", (e) => {
+          const id = a.getAttribute("href").slice(1);
+          const el = document.getElementById(id);
+          if (el) {
+            e.preventDefault();
+            el.scrollIntoView({ behavior: "smooth" });
+            el.setAttribute("tabindex", "-1");
+            el.focus({ preventScroll: true });
+          }
+        });
+      });
+
+      // Mailto fallback — gebruikt jouw hoofdmail
+      document.querySelector("form")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const data = new FormData(e.target);
+        const name = encodeURIComponent(data.get("name"));
+        const email = encodeURIComponent(data.get("email"));
+        const message = encodeURIComponent(data.get("message"));
+        window.location.href = `mailto:yarosh.yaroslav3206@gmail.com?subject=Portfolio%20bericht%20van%20${name}&body=${message}%0A%0Afrom:%20${email}`;
+      });
+    </script>
+  </body>
+</html>
